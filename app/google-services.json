@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "860584740912",
+    "project_id": "eachdrop-8888",
+    "storage_bucket": "eachdrop-8888.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:860584740912:android:22f69a59ff4c990c9e85f5",
+        "android_client_info": {
+          "package_name": "com.yousful.eachdrop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB290d3hhA1LxEWDWk-z1Y-mQkBUZvvN9U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
